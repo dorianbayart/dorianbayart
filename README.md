@@ -14,9 +14,9 @@ technical_background:
   - Front-End Developer
   - Full Stack Developer
   - Back-End Developer / Scrum Master
-languages: [JavaScript, TypeScript, Swift, Bash]
+languages: [JavaScript, TypeScript, Bash]
 currently_learning: [AI Agents & MCP, Blockchain, Three.js]
-hobbies: [Photography, Traveling, Music, Athletism, Handball]
+hobbies: [Photography, Traveling, Music, Athletics, Handball]
 ```
 
 ### Projects
